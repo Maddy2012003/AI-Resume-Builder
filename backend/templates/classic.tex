@@ -1,0 +1,66 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Section formatting
+\newcommand{\ressection}[1]{%
+  \vspace{8pt}{\large\bfseries #1}\vspace{2pt}\hrule\vspace{6pt}%
+}
+
+\begin{document}
+
+% Header
+\begin{center}
+  {\LARGE\bfseries John Doe}\\[4pt]
+  San Francisco, CA $\cdot$ (555) 123-4567 $\cdot$ john.doe@email.com\\[2pt]
+  \href{https://linkedin.com/in/johndoe}{linkedin.com/in/johndoe} $\cdot$
+  \href{https://github.com/johndoe}{github.com/johndoe}
+\end{center}
+
+\ressection{Summary}
+Senior software engineer with 6+ years of experience building scalable web applications and distributed systems. Passionate about clean code, developer tooling, and mentoring junior engineers.
+
+\ressection{Experience}
+
+\textbf{Senior Software Engineer} \hfill Jan 2022 -- Present\\
+\textit{TechCorp Inc., San Francisco, CA}
+\begin{itemize}[leftmargin=*, nosep, topsep=2pt]
+  \item Led migration of monolithic application to microservices, reducing deploy times by 70\%
+  \item Designed and implemented real-time data pipeline processing 2M+ events/day
+  \item Mentored team of 4 junior engineers through code reviews and pair programming
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Software Engineer} \hfill Jun 2019 -- Dec 2021\\
+\textit{StartupXYZ, Austin, TX}
+\begin{itemize}[leftmargin=*, nosep, topsep=2pt]
+  \item Built RESTful API serving 500K+ daily active users with 99.9\% uptime
+  \item Implemented CI/CD pipeline reducing release cycle from 2 weeks to 2 days
+  \item Developed internal dashboard saving operations team 15 hours/week
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Junior Developer} \hfill Aug 2017 -- May 2019\\
+\textit{WebAgency Co., Portland, OR}
+\begin{itemize}[leftmargin=*, nosep, topsep=2pt]
+  \item Developed responsive web applications for 10+ clients using React and Node.js
+  \item Reduced page load times by 40\% through code splitting and lazy loading
+\end{itemize}
+
+\ressection{Education}
+
+\textbf{B.S. Computer Science} \hfill 2013 -- 2017\\
+\textit{University of California, Berkeley} \hfill GPA: 3.7/4.0
+
+\ressection{Skills}
+
+\textbf{Languages:} Python, JavaScript/TypeScript, Go, SQL\\
+\textbf{Frameworks:} React, Node.js, FastAPI, Django\\
+\textbf{Tools:} Docker, Kubernetes, AWS, PostgreSQL, Redis, Git
+
+\end{document}

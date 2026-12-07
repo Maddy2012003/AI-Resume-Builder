@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Base colors - from Pencil designs */
+    --background: 222 14% 8%;
+    --foreground: 210 20% 92%;
+    --card: 222 14% 10%;
+    --card-foreground: 210 20% 92%;
+    --popover: 222 14% 10%;
+    --popover-foreground: 210 20% 92%;
+    --primary: 262 100% 62%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 13% 15%;
+    --secondary-foreground: 210 20% 92%;
+    --muted: 220 13% 14%;
+    --muted-foreground: 215 16% 55%;
+    --accent: 262 100% 62%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 18%;
+    --input: 220 13% 18%;
+    --ring: 262 100% 62%;
+    --radius: 0.5rem;
+
+    /* Brand colors */
+    --brand: #aa3bff;
+    --brand-dim: #7c22c0;
+    --brand-glow: rgba(170, 59, 255, 0.2);
+
+    /* Surface colors - from Pencil */
+    --bg-base: #0a0a0f;
+    --bg-elevated: #0f0f18;
+    --bg-card: #12121a;
+    --editor-bg: #0d0e12;
+    --preview-bg: #090a0e;
+    --panel-border: #1e1f26;
+    --surface: #111218;
+    --surface-hover: #16171e;
+
+    /* Sidebar */
+    --sidebar-width: 72px;
+    --sidebar-bg: #0f0f18;
+
+    /* Agent colors */
+    --agent-blue: #3b82f6;
+    --agent-purple: #a855f7;
+    --agent-green: #22c55e;
+    --agent-orange: #f97316;
+    --agent-cyan: #06b6d4;
+    --agent-pink: #ec4899;
+    --agent-yellow: #eab308;
+    --agent-indigo: #6366f1;
+    --agent-teal: #14b8a6;
+    --agent-rose: #f43f5e;
+
+    /* Status colors */
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --error: #ef4444;
+    --info: #3b82f6;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground));
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #aa3bff 0%, #6366f1 50%, #38bdf8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .panel-glow {
+    box-shadow: 0 0 0 1px rgba(170, 59, 255, 0.1), 0 4px 24px rgba(0, 0, 0, 0.4);
+  }
+
+  .agent-ring-blue { box-shadow: 0 0 0 2px #3b82f6; }
+  .agent-ring-purple { box-shadow: 0 0 0 2px #a855f7; }
+  .agent-ring-green { box-shadow: 0 0 0 2px #22c55e; }
+  .agent-ring-orange { box-shadow: 0 0 0 2px #f97316; }
+  .agent-ring-cyan { box-shadow: 0 0 0 2px #06b6d4; }
+  .agent-ring-pink { box-shadow: 0 0 0 2px #ec4899; }
+  .agent-ring-yellow { box-shadow: 0 0 0 2px #eab308; }
+  .agent-ring-indigo { box-shadow: 0 0 0 2px #6366f1; }
+  .agent-ring-teal { box-shadow: 0 0 0 2px #14b8a6; }
+  .agent-ring-rose { box-shadow: 0 0 0 2px #f43f5e; }
+}

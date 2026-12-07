@@ -1,0 +1,114 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.5in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Colors
+\definecolor{accent}{RGB}{40, 100, 160}
+\definecolor{lightgray}{RGB}{100, 100, 100}
+
+% Custom commands
+\newcommand{\accentrule}{\textcolor{accent}{\rule{\linewidth}{1.5pt}}}
+\newcommand{\sectiontitle}[1]{%
+  \vspace{10pt}{\color{accent}\large\bfseries #1}\vspace{3pt}\\%
+  \textcolor{accent}{\rule{\linewidth}{0.4pt}}\vspace{4pt}%
+}
+
+\begin{document}
+
+% Header
+\begin{center}
+  \accentrule\\[8pt]
+  {\Huge\bfseries\color{accent} Sarah Chen}\\[6pt]
+  {\color{lightgray}Full Stack Developer}\\[6pt]
+  {\small
+    seattle@email.com $\mid$ (555) 987-6543 $\mid$ Seattle, WA\\[2pt]
+    \href{https://sarahchen.dev}{sarahchen.dev} $\mid$
+    \href{https://github.com/sarahchen}{github.com/sarahchen} $\mid$
+    \href{https://linkedin.com/in/sarahchen}{linkedin.com/in/sarahchen}
+  }\\[4pt]
+  \accentrule
+\end{center}
+
+\begin{minipage}[t]{0.32\textwidth}
+  \sectiontitle{Skills}
+
+  \textbf{\color{accent}Frontend}\\
+  React, Vue.js, TypeScript\\
+  Tailwind CSS, Next.js\\[6pt]
+
+  \textbf{\color{accent}Backend}\\
+  Node.js, Python, Go\\
+  GraphQL, REST APIs\\[6pt]
+
+  \textbf{\color{accent}DevOps}\\
+  AWS, Docker, Terraform\\
+  GitHub Actions, Linux\\[6pt]
+
+  \textbf{\color{accent}Databases}\\
+  PostgreSQL, MongoDB\\
+  Redis, Elasticsearch
+
+  \sectiontitle{Education}
+
+  \textbf{M.S. Computer Science}\\
+  {\small University of Washington}\\
+  {\small\color{lightgray}2017 -- 2019}\\[6pt]
+
+  \textbf{B.S. Mathematics}\\
+  {\small UCLA}\\
+  {\small\color{lightgray}2013 -- 2017}
+
+  \sectiontitle{Certifications}
+
+  AWS Solutions Architect\\
+  {\small\color{lightgray}2023}\\[4pt]
+  Google Cloud Professional\\
+  {\small\color{lightgray}2022}
+
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{0.64\textwidth}
+  \sectiontitle{Experience}
+
+  \textbf{Senior Full Stack Developer} \hfill {\small\color{lightgray}2022 -- Present}\\
+  {\color{accent}\textit{CloudScale Technologies, Seattle}}
+  \begin{itemize}[leftmargin=*, nosep, topsep=3pt]
+    \item Architected and built real-time collaboration platform serving 50K+ users
+    \item Reduced API response times by 60\% through caching and query optimization
+    \item Led frontend migration from Vue 2 to React, improving developer velocity
+    \item Established testing culture: increased code coverage from 30\% to 85\%
+  \end{itemize}
+
+  \vspace{6pt}
+  \textbf{Full Stack Developer} \hfill {\small\color{lightgray}2019 -- 2022}\\
+  {\color{accent}\textit{DataFlow Systems, San Francisco}}
+  \begin{itemize}[leftmargin=*, nosep, topsep=3pt]
+    \item Built data visualization dashboard processing 10M+ data points daily
+    \item Designed microservices architecture handling 100K concurrent connections
+    \item Implemented OAuth 2.0 and RBAC reducing security incidents by 90\%
+    \item Mentored 3 junior developers through structured onboarding program
+  \end{itemize}
+
+  \vspace{6pt}
+  \textbf{Software Engineer Intern} \hfill {\small\color{lightgray}Summer 2018}\\
+  {\color{accent}\textit{Microsoft, Redmond}}
+  \begin{itemize}[leftmargin=*, nosep, topsep=3pt]
+    \item Developed internal tool for automated code review, adopted by 200+ engineers
+    \item Improved build pipeline efficiency by 25\% through parallel task execution
+  \end{itemize}
+
+  \sectiontitle{Projects}
+
+  \textbf{\href{https://github.com/sarahchen/devtools}{DevTools CLI}} -- Open-source developer toolkit with 2K+ GitHub stars. Built with Go, provides scaffolding, linting, and deployment automation.\\[6pt]
+
+  \textbf{\href{https://github.com/sarahchen/realtime-board}{Realtime Board}} -- Collaborative whiteboard app using WebSockets and Canvas API. Supports 100+ concurrent editors with conflict-free replicated data types.
+
+\end{minipage}
+
+\end{document}

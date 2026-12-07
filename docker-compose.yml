@@ -1,0 +1,53 @@
+# ResumeAI Docker Compose Configuration
+# Usage: docker compose up --build
+#
+# This runs both frontend and backend in containers for local development.
+# For production, use separate Dockerfiles with proper build stages.
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - CORS_ORIGINS=http://localhost:5173,http://localhost:3000
+      - MAX_LATEX_SIZE=102400
+      - RATE_LIMIT_PER_MINUTE=10
+    volumes:
+      # Mount source for hot reload during development
+      - ./backend:/app
+      # Exclude venv and pycache from mount
+      - /app/venv
+      - /app/__pycache__
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://backend:8000
+    volumes:
+      # Mount source for hot reload during development
+      - ./frontend:/app
+      # Exclude node_modules from mount (use container's version)
+      - /app/node_modules
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+# Optional: Add a network for service discovery
+networks:
+  default:
+    name: resumeai-network

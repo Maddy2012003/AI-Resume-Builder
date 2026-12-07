@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Minimal section style
+\newcommand{\sect}[1]{\vspace{14pt}{\large\bfseries\MakeUppercase{#1}}\vspace{6pt}\par}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Alex Rivera}\\[8pt]
+  {\small alex.rivera@email.com $\cdot$ (555) 456-7890 $\cdot$ Denver, CO}\\[2pt]
+  {\small \href{https://alexrivera.io}{alexrivera.io} $\cdot$ \href{https://github.com/arivera}{github.com/arivera}}
+\end{center}
+
+\sect{About}
+
+Backend engineer focused on building reliable, high-performance systems. Experience with distributed computing, database internals, and infrastructure automation. Open-source contributor and technical writer.
+
+\sect{Experience}
+
+\textbf{Backend Engineer} at \textbf{Stripe} \hfill 2021 -- Present
+\begin{itemize}[leftmargin=1.5em, nosep, topsep=4pt]
+  \item Designed payment processing pipeline handling \$2B+ in annual transactions
+  \item Built idempotency layer eliminating duplicate charges across retry scenarios
+  \item Optimized database queries reducing p99 latency from 800ms to 120ms
+\end{itemize}
+
+\vspace{8pt}
+\textbf{Software Engineer} at \textbf{Datadog} \hfill 2019 -- 2021
+\begin{itemize}[leftmargin=1.5em, nosep, topsep=4pt]
+  \item Developed metrics ingestion service processing 500K events per second
+  \item Implemented distributed tracing for internal microservices
+  \item Contributed to open-source Go client library used by 5K+ organizations
+\end{itemize}
+
+\vspace{8pt}
+\textbf{Junior Engineer} at \textbf{DigitalOcean} \hfill 2017 -- 2019
+\begin{itemize}[leftmargin=1.5em, nosep, topsep=4pt]
+  \item Built internal tooling for automated infrastructure provisioning
+  \item Reduced deployment failures by 45\% through improved health checks
+\end{itemize}
+
+\sect{Education}
+
+\textbf{B.S. Computer Engineering} \hfill 2013 -- 2017\\
+Colorado School of Mines
+
+\sect{Skills}
+
+Go, Python, Rust, PostgreSQL, Kafka, gRPC, Kubernetes, Terraform, AWS, Linux
+
+\sect{Writing}
+
+Technical blog at \href{https://alexrivera.io/blog}{alexrivera.io/blog} with 50K+ monthly readers covering distributed systems, database performance, and engineering culture.
+
+\end{document}
